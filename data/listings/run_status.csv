@@ -3,3 +3,4 @@ run_id,run_attempt,run_at_utc,run_date_utc,trigger,snapshot_result,indicators_re
 42234130195,1,2026-11-06T14:27:53+00:00,2026-11-06,schedule,success,success,success,0,no_input_rows,success_no_data
 43445661468,1,2026-11-13T14:45:01+00:00,2026-11-13,schedule,success,success,success,0,no_input_rows,success_no_data
 44765331995,1,2026-11-20T15:38:55+00:00,2026-11-20,schedule,success,success,success,0,no_input_rows,success_no_data
+46037081049,1,2026-11-27T16:51:21+00:00,2026-11-27,schedule,success,success,success,0,no_input_rows,success_no_data
